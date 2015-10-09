@@ -11,7 +11,7 @@
 <h4>Considerciones Generales </h4>
 <table>
 <tr>
-  <td><strong>ID</strong></td>
+  <td><strong>Id</strong></td>
   <td><strong>Nombre</strong></td>
   <td><strong>Descripción</strong></td>
   <td><strong>Estado</strong></td>
@@ -52,4 +52,78 @@
   <td>Sin comenzar</td>
 </tr>
 <table>
+
+
+<h4>Codificación</h4>
+<table>
+<tr>
+  <td><strong>Id</strong></td>
+  <td><strong>Nombre</strong></td>
+  <td><strong>Descripción</strong></td>
+  <td><strong>Estado</strong></td>
+</tr>
+
+<tr>
+  <td>6</td>
+  <td>Información de la imagen</td>
+  <td>Se podra acceder a la información de la imagen como: tipo de fichero, histograma, tamaño de la imagen, rango de valores, brillo y contraste, entropía, posición y nivel de gris.</td>
+  <td>Sin comenzar</td>
+</tr>
+
+<tr>
+  <td>7</td>
+  <td>Transformaciones lineales por tramos</td>
+  <td>Permitir al usuario diseñar una trasnformación lineal por tramos introduciendo los datos de tramos y coordenadas, y visualizarla en una gráfica.</td>
+  <td>Sin comenzar</td>
+</tr>
+
+<tr>
+  <td>8</td>
+  <td>Ajuste lineal del brillo y contraste</td>
+  <td>Modificar brillo y contraste dando valores finales manualmente en tiempo real.</td>
+  <td>Sin comenzar</td>
+</tr>
+
+<tr>
+  <td>9</td>
+  <td>Ecualización del histograma</td>
+  <td></td>
+  <td>Sin comenzar</td>
+</tr>
+
+<tr>
+  <td>10</td>
+  <td>Especificación del histograma</td>
+  <td></td>
+  <td>Sin comenzar</td>
+</tr>
+
+<tr>
+  <td>11</td>
+  <td>Corrección Gamma</td>
+  <td></td>
+  <td>Sin comenzar</td>
+</tr>
+
+<tr>
+  <td>12</td>
+  <td>Perfil (Image-Cross Section) (Opcional)</td>
+  <td></td>
+  <td>Sin comenzar</td>
+</tr>
+
+<tr>
+  <td>13</td>
+  <td>Simulación de la digitalización de una imagen (Opcional)</td>
+  <td></td>
+  <td>Sin comenzar</td>
+</tr>
+
+<tr>
+  <td>14</td>
+  <td>Diferencia entre dos imágenes</td>
+  <td></td>
+  <td>Sin comenzar</td>
+</tr>
+</table>
  
