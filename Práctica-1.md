@@ -20,7 +20,7 @@
 <tr>
   <td>1</td>
   <td>Abrir/Almacenar imágenes</td>
-  <td>Abrir y guardar imágenes de al menos un formato de compresión con y sin pérdida (.JPEG, .TIFF).</td>
+  <td>Abrir y guardar imágenes de al menos un formato de compresión con y sin pérdida (.JPEG, <strike>.TIFF</strike>,<strong>.PNG</strong>).</td>
   <td>En progreso</td>
 </tr>
 
