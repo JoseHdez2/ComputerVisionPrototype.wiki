@@ -26,9 +26,9 @@
 
 <tr>
   <td>2</td>
-  <td>Uso de tablas de trasnformación</td>
+  <td>Uso de tablas de transformación</td>
   <td>Para las operaciones de punto (solo el nivel de gris) almacenar en una tabla los valores de entrada y salida de cada píxel en vez de calcular cada píxel con su fórmula.</td>
-  <td>Sin comenzar</td>
+  <td>En progreso</td>
 </tr>
 
 <tr>
@@ -41,7 +41,7 @@
 <tr>
   <td>4</td>
   <td>Imágenes en color</td>
-  <td>Si se abre imágenes en color se añadirá la opción de transformarla a escala de grises mediante las trasnformaciones estándar (NTSC o PAL).</td>
+  <td>Si se abre imágenes en color se añadirá la opción de transformarla a escala de grises mediante las transformaciones estándar (NTSC o PAL).</td>
   <td>Sin comenzar</td>
 </tr>
 
@@ -73,7 +73,7 @@
 <tr>
   <td>7</td>
   <td>Transformaciones lineales por tramos</td>
-  <td>Permitir al usuario diseñar una trasnformación lineal por tramos introduciendo los datos de tramos y coordenadas, y visualizarla en una gráfica.</td>
+  <td>Permitir al usuario diseñar una transformación lineal por tramos introduciendo los datos de tramos y coordenadas, y visualizarla en una gráfica.</td>
   <td>Sin comenzar</td>
 </tr>
 
