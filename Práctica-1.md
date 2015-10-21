@@ -87,7 +87,7 @@
 <tr>
   <td>9</td>
   <td>Ecualización del histograma</td>
-  <td></td>
+  <td>A partir de un histograma absoluto con un contraste muy pobre, obtener una nueva imagen con mejor contraste.</td>
   <td>Sin comenzar</td>
 </tr>
 
