@@ -94,7 +94,7 @@
 <tr>
   <td>10</td>
   <td>Especificación del histograma</td>
-  <td></td>
+  <td>Obtener nuevo histograma de un imagen a partir del histograma de otra imagen.</td>
   <td>Sin comenzar</td>
 </tr>
 
