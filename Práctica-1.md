@@ -28,14 +28,14 @@
   <td>2</td>
   <td>Uso de tablas de transformación</td>
   <td>Para las operaciones de punto (solo el nivel de gris) almacenar en una tabla los valores de entrada y salida de cada píxel en vez de calcular cada píxel con su fórmula.</td>
-  <td>En progreso</td>
+  <td>Terminado</td>
 </tr>
 
 <tr>
   <td>3</td>
   <td>Visualización de la imagen de entrada y la de salida</td>
   <td>Siempre que se modifique una imagen, el resultado aparecerá en una nueva ventana como una nueva imagen.</td>
-  <td>Sin comenzar</td>
+  <td>Terminado</td>
 </tr>
 
 <tr>
