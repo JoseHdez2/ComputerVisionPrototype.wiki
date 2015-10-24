@@ -49,7 +49,7 @@
   <td>5</td>
   <td>ROI (Region of Interest</td>
   <td>En todo momento se podrá seleccionar una región de la imagen y trabajar con ella, como si fuera una imagen nueva.</td>
-  <td>En progreso</td>
+  <td>Terminado</td>
 </tr>
 <table>
 
