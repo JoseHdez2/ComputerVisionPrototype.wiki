@@ -115,15 +115,15 @@
 <tr>
   <td>13</td>
   <td>Simulación de la digitalización de una imagen (Opcional)</td>
-  <td></td>
   <td>Realizar un muestreo y una cuantización de una imagen.</td>
+  <td>Sin comenzar</td>
 </tr>
 
 <tr>
   <td>14</td>
   <td>Diferencia entre dos imágenes</td>
-  <td></td>
   <td>Resta entre los histogramas de las imágenes para obtener uno nuevo y poder mostrar las diferencias.</td>
+  <td>Sin comenzar</td>
 </tr>
 </table>
  
