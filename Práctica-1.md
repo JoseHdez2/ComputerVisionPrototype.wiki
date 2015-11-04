@@ -101,14 +101,14 @@
 <tr>
   <td>11</td>
   <td>Corrección Gamma</td>
-  <td></td>
+  <td>Trabajar con factor gamma para corregir este valor de cada dispositivo.</td>
   <td>Sin comenzar</td>
 </tr>
 
 <tr>
   <td>12</td>
   <td>Perfil (Image-Cross Section) (Opcional)</td>
-  <td></td>
+  <td>-</td>
   <td>Sin comenzar</td>
 </tr>
 
@@ -116,14 +116,14 @@
   <td>13</td>
   <td>Simulación de la digitalización de una imagen (Opcional)</td>
   <td></td>
-  <td>Sin comenzar</td>
+  <td>Realizar un muestreo y una cuantización de una imagen.</td>
 </tr>
 
 <tr>
   <td>14</td>
   <td>Diferencia entre dos imágenes</td>
   <td></td>
-  <td>Sin comenzar</td>
+  <td>Resta entre los histogramas de las imágenes para obtener uno nuevo y poder mostrar las diferencias.</td>
 </tr>
 </table>
  
