@@ -81,14 +81,14 @@
   <td>8</td>
   <td>Ajuste lineal del brillo y contraste</td>
   <td>Modificar brillo y contraste dando valores finales manualmente en tiempo real.</td>
-  <td>Sin comenzar</td>
+  <td>En progreso</td>
 </tr>
 
 <tr>
   <td>9</td>
   <td>Ecualización del histograma</td>
   <td>A partir de un histograma absoluto con un contraste muy pobre, obtener una nueva imagen con mejor contraste.</td>
-  <td>Sin comenzar</td>
+  <td>En progreso</td>
 </tr>
 
 <tr>
