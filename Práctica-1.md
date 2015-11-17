@@ -42,7 +42,7 @@
   <td>4</td>
   <td>Imágenes en color</td>
   <td>Si se abre imágenes en color se añadirá la opción de transformarla a escala de grises mediante las transformaciones estándar (NTSC o PAL).</td>
-  <td>Sin comenzar</td>
+  <td>En progreso</td>
 </tr>
 
 <tr>
