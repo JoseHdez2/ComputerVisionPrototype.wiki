@@ -42,7 +42,7 @@
   <td>4</td>
   <td>Imágenes en color</td>
   <td>Si se abre imágenes en color se añadirá la opción de transformarla a escala de grises mediante las transformaciones estándar (NTSC o PAL).</td>
-  <td>En progreso</td>
+  <td>Terminado</td>
 </tr>
 
 <tr>
@@ -67,7 +67,7 @@
   <td>6</td>
   <td>Información de la imagen</td>
   <td>Se podra acceder a la información de la imagen como: tipo de fichero, histograma, tamaño de la imagen, rango de valores, brillo y contraste, entropía, posición y nivel de gris.</td>
-  <td>En progreso</td>
+  <td>Terminado</td>
 </tr>
 
 <tr>
