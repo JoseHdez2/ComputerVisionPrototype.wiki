@@ -81,7 +81,7 @@
   <td>8</td>
   <td>Ajuste lineal del brillo y contraste</td>
   <td>Modificar brillo y contraste dando valores finales manualmente en tiempo real.</td>
-  <td>En progreso</td>
+  <td>Terminado</td>
 </tr>
 
 <tr>
