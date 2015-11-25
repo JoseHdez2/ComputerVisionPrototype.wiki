@@ -74,7 +74,7 @@
   <td>7</td>
   <td>Transformaciones lineales por tramos</td>
   <td>Permitir al usuario diseñar una transformación lineal por tramos introduciendo los datos de tramos y coordenadas, y visualizarla en una gráfica.</td>
-  <td>Sin comenzar</td>
+  <td><strong>Sin comenzar</strong></td>
 </tr>
 
 <tr>
@@ -88,42 +88,42 @@
   <td>9</td>
   <td>Ecualización del histograma</td>
   <td>A partir de un histograma absoluto con un contraste muy pobre, obtener una nueva imagen con mejor contraste.</td>
-  <td>En progreso</td>
+  <td><strong>En progreso<strong></td>
 </tr>
 
 <tr>
   <td>10</td>
   <td>Especificación del histograma</td>
   <td>Obtener nuevo histograma de un imagen a partir del histograma de otra imagen.</td>
-  <td>Sin comenzar</td>
+  <td><strong>Sin comenzar<strong></td>
 </tr>
 
 <tr>
   <td>11</td>
   <td>Corrección Gamma</td>
   <td>Trabajar con factor gamma para corregir este valor de cada dispositivo.</td>
-  <td>Sin comenzar</td>
+  <td><strong>Sin comenzar<strong></td>
 </tr>
 
 <tr>
   <td>12</td>
   <td>Perfil (Image-Cross Section) (Opcional)</td>
   <td>-</td>
-  <td>Sin comenzar</td>
+  <td><strong>Sin comenzar<strong></td>
 </tr>
 
 <tr>
   <td>13</td>
   <td>Simulación de la digitalización de una imagen (Opcional)</td>
   <td>Realizar un muestreo y una cuantización de una imagen.</td>
-  <td>Sin comenzar</td>
+  <td><strong>Sin comenzar<strong></td>
 </tr>
 
 <tr>
   <td>14</td>
   <td>Diferencia entre dos imágenes</td>
   <td>Resta entre los histogramas de las imágenes para obtener uno nuevo y poder mostrar las diferencias.</td>
-  <td>Sin comenzar</td>
+  <td><strong>Sin comenzar<strong></td>
 </tr>
 </table>
  
