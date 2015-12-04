@@ -123,7 +123,7 @@
   <td>14</td>
   <td>Diferencia entre dos imágenes</td>
   <td>Resta entre los histogramas de las imágenes para obtener uno nuevo y poder mostrar las diferencias.</td>
-  <td><strong>En progreso<strong></td>
+  <td>Terminado</td>
 </tr>
 </table>
  
