@@ -95,7 +95,7 @@
   <td>10</td>
   <td>Especificación del histograma</td>
   <td>Obtener nuevo histograma de un imagen a partir del histograma de otra imagen.</td>
-  <td><strong>En progresor<strong></td>
+  <td>Terminado</td>
 </tr>
 
 <tr>
