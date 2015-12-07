@@ -19,28 +19,28 @@
   <td>1</td>
   <td>Espejo Vertical</td>
   <td>Intercambiar el orden de las filas haciendo que lo que estaba arriba pase a estar abajo.</td>
-  <td><strong>Sin comenzar<strong></td>
+  <td>Terminado</td>
 </tr>
 
 <tr>
   <td>2</td>
   <td>Espejo Horizontal</td>
   <td>Intercambiar el orden de las columnas haciendo que lo que estaba a la izquierda pase a estar a la derecha.</td>
-  <td><strong>Sin comenzar<strong></td>
+  <td>Terminado</td>
 </tr>
 
 <tr>
   <td>3</td>
   <td>Traspuesta de una imagen</td>
   <td>Intercambiar filas por columnas (1ª fila -> 1ªcolumna).</td>
-  <td><strong>Sin comenzar<strong></td>
+  <td>Terminado</td>
 </tr>
 
 <tr>
   <td>4</td>
   <td>Transformacion de escalado</td>
   <td>Incrementar o decrementar tamaño de la imagen mediante un tamaño nuevo dado o mediante una proporción.</td>
-  <td><strong>Sin comenzar<strong></td>
+  <td><strong>En progreso<strong></td>
 </tr>
 
 <tr>
