@@ -40,21 +40,21 @@
   <td>4</td>
   <td>Transformacion de escalado</td>
   <td>Incrementar o decrementar tamaño de la imagen mediante un tamaño nuevo dado o mediante una proporción.</td>
-  <td><strong>En progreso<strong></td>
+  <td>Terminado</td>
 </tr>
 
 <tr>
   <td>5</td>
   <td>Rotaciones múltiplo de 90º</td>
   <td>Rotaciones de 90º, 180º y 270º.</td>
-  <td><strong>Sin comenzar<strong></td>
+  <td><strong>En progreso<strong></td>
 </tr>
 
 <tr>
   <td>6</td>
   <td>Transformacion de rotación</td>
   <td>Rotar imagen en base a un ángulo dado no rectángulo.</td>
-  <td><strong>Sin comenzar<strong></td>
+  <td><strong>En progreso<strong></td>
 </tr>
 <table>
 
