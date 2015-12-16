@@ -47,7 +47,7 @@
   <td>5</td>
   <td>Rotaciones múltiplo de 90º</td>
   <td>Rotaciones de 90º, 180º y 270º.</td>
-  <td><strong>En progreso<strong></td>
+  <td>Terminado</td>
 </tr>
 
 <tr>
