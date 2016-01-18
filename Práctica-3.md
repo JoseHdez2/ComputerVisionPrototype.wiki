@@ -54,7 +54,7 @@
   <td>6</td>
   <td>Transformacion de rotación</td>
   <td>Rotar imagen en base a un ángulo dado no rectángulo.</td>
-  <td><strong>En progreso<strong></td>
+  <td>Terminado</td>
 </tr>
 <table>
 
