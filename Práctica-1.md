@@ -74,7 +74,7 @@
   <td>7</td>
   <td>Transformaciones lineales por tramos</td>
   <td>Permitir al usuario diseñar una transformación lineal por tramos introduciendo los datos de tramos y coordenadas, y visualizarla en una gráfica.</td>
-  <td><strong>En progreso</strong></td>
+  <td>Terminado</td>
 </tr>
 
 <tr>
@@ -102,7 +102,7 @@
   <td>11</td>
   <td>Corrección Gamma</td>
   <td>Trabajar con factor gamma para corregir este valor de cada dispositivo.</td>
-  <td><strong>En progreso<strong></td>
+  <td>Terminado</td>
 </tr>
 
 <tr>
